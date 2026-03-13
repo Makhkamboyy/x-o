@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Neon Battle</title>
+    <meta name="description" content="Zamonaviy va jalb qiluvchi Tic-Tac-Toe o'yini. Neon dizayn va interaktiv tajriba.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div id="mode-modal" class="modal active">
+        <div class="modal-content">
+            <h2 class="logo">REJIMNI<span>TANLANG</span></h2>
+            <div class="modal-actions">
+                <button id="pvp-btn" class="btn primary">2 O'YINCHI (PVP)</button>
+                <button id="pvc-btn" class="btn secondary">ROBOT BILAN (AI)</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1 class="logo">TIC TAC<span>TOE</span></h1>
+            <div class="status-box">
+                <span id="p-x" class="player-label active">X</span>
+                <span id="turn-text">TURN</span>
+                <span id="p-o" class="player-label">O</span>
+            </div>
+        </header>
+
+        <main class="game-board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </main>
+
+        <section class="score-board">
+            <div class="score-card x-score">
+                <span class="label">PLAYER X</span>
+                <span id="score-x" class="value">0</span>
+            </div>
+            <div class="score-card ties">
+                <span class="label">TIES</span>
+                <span id="score-ties" class="value">0</span>
+            </div>
+            <div class="score-card o-score">
+                <span class="label">PLAYER O</span>
+                <span id="score-o" class="value">0</span>
+            </div>
+        </section>
+
+        <footer>
+            <button id="reset-btn" class="btn">RESET GAME</button>
+        </footer>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2 id="winner-text">X WON!</h2>
+            <div class="modal-actions">
+                <button id="new-game-btn" class="btn primary">NEW ROUND</button>
+                <button id="restart-score-btn" class="btn secondary">RESET ALL</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
